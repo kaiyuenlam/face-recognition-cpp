@@ -1,0 +1,8 @@
+# Build output
+build/
+
+# Downloaded models (fetch with scripts/download_models.sh)
+models/*.onnx
+
+# Enrolled face data is personal biometric data - never commit it
+data/gallery.yml
