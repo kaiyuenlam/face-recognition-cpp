@@ -1,5 +1,10 @@
 # Real-Time Face Recognition (C++ / OpenCV)
 
+<!-- Record a short demo (enroll a face, show known vs unknown), save it as
+     assets/demo.gif, then uncomment:
+![Demo](assets/demo.gif)
+-->
+
 Real-time face detection and recognition from a webcam or video file, written in C++17 using OpenCV's DNN module. Faces are detected with **YuNet**, encoded into 128-dimensional embeddings with **SFace**, and matched against a gallery of enrolled identities using cosine similarity — all running live at interactive frame rates on CPU.
 
 ## Features
